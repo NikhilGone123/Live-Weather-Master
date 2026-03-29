@@ -1,0 +1,1 @@
+Live Weather Master is a responsive web application that provides real-time weather information for any location. The application fetches live data from a weather API and displays essential weather details in a clean and user-friendly interface.
