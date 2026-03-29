@@ -1,0 +1,195 @@
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+body{
+    background: url(./2148933766.jpg);
+    background-position: bottom;
+    background-attachment: fixed;
+    font-family: "comfortaa" ,sans-serif;
+    color: white;
+}
+.searchBar{
+    height: 10vh;
+    /* background-color: black; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.searchBarParentDiv{
+    width: 50%;
+    height: fit-content;
+    position: relative;
+}
+.inputfield{
+    padding: 10px;
+    width: 100%;
+    border-radius: 25px;
+    outline: none;
+    border: 0px;
+}
+.searchIcon{
+    position: absolute;
+    right: 10px;
+    top: 5px;
+}
+.searchIcon:hover{
+    cursor: pointer;
+}
+.mainContentDiv{
+    /* height: 90vh; */
+    flex-direction: row;
+    padding: 20px;
+}
+.leftDiv{
+    width: 30%;
+    /* height: 100%; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.rightDiv{
+    width: 70%;
+    /* height: 100%; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-right: 45px;
+}
+
+.leftChildDiv{
+    background: rgba(212,212, 212, 0.4);
+    width: 85%;
+    margin: auto;
+    /* height: 40vh; */
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    padding-bottom: 15px;
+}
+.currentTempDiv h6{
+    font-size: larger;
+}
+#cityName{
+    font-size: xx-large;
+}
+#cityTemp{
+    font-size: x-large;
+}
+#comingFiveDaysTitle{
+    font-size: x-large;
+}
+.extraMetric{
+     background: rgba(212,212, 212, 0.4);
+     padding:5% 2%;
+     width: fit-content;
+     border-radius: 15px;
+     align-items: center;
+     backdrop-filter: blur(15px);
+}
+.rightRow{
+    /* height: 27vh; */
+    width: 100%;
+}
+.rowTwoDiv{
+    background: rgba(212,212, 212, 0.4);
+    backdrop-filter: blur(15px);
+    width: 45%;
+    /* height:85%; */
+    border-radius: 15px;
+}
+.todayTemp{
+    background: rgba(212,212, 212, 0.4);
+    backdrop-filter: blur(15px);
+    width:fit-content;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
+@media only screen and (max-width: 767px){
+    body {
+        overflow-x: hidden;
+        background-attachment: scroll;
+        background-size: cover;
+        background-position: center;
+    }
+    .leftDiv{
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+        align-items: center;
+    }
+    .rightDiv{
+        width: 100%;
+        max-width: 100%;
+        padding-right: 0px;
+        gap: 15px;
+    }
+    .mainContentDiv{
+        /* height: 90vh; */
+        flex-direction: column;
+        padding: 10px 0 30px 0;
+    }
+    .searchBar{
+        width: 100%;
+    }
+    .searchBarParentDiv{
+        width: 85%;
+        height: fit-content;
+        position: relative;
+    }
+    .leftChildDiv{
+        width: 90%;
+        margin: 0 auto;
+    }
+    .rowOne{
+        flex-wrap: wrap;
+        width: 90%;
+        margin: auto;
+        /* height:45vh; */
+        gap: 10px;
+        justify-content: center;
+    }
+    .rowTwo{
+        flex-direction: column;
+        gap:10px;
+        /* height: 30vh; */
+        align-items: center;
+    }
+    .rowTwoDiv{
+        backdrop-filter: blur(15px);
+        width: 90%;
+        height:auto;
+        border-radius: 15px;
+    }
+    .extraMetric{
+        width: 48%;
+        justify-content: flex-start;
+    }
+    .rowThree{
+        width: 90%;
+        margin: auto;
+    }
+    .todayTempParentDiv{
+        flex-wrap: wrap;
+        width: 100%;
+        margin: auto;
+        gap: 10px;
+        justify-content: center;
+    }
+    .todayTemp{
+        width: 30%;
+        min-width: 100px;
+    }
+} 
